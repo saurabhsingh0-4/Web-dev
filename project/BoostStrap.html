@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dwoudy</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  background-color: aqua;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+}
+
+nav div ul {
+  display: flex;
+  gap: 20px;
+  font-size: large;
+  list-style-type: none;
+  cursor: pointer;
+}
+
+nav div button {
+  border-radius: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border: none;
+}
+
+nav div button:hover {
+  background-color: rgb(21, 128, 243);
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  padding: 40px 80px;
+  justify-content: space-around;
+  align-items: center;
+  background-color: aqua;
+  flex-wrap: wrap;
+}
+
+.hero div {
+  width: 50%;
+}
+
+.hero div h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero div p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.hero div button {
+  border-radius: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  width: 100px;
+}
+
+.hero div button:hover {
+  background-color: rgb(21, 128, 243);
+  color: white;
+}
+
+.hero div img {
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgb(35, 222, 6);
+  transition: all 0.5s ease-in-out;
+}
+
+.hero div img:hover {
+  transform: rotate(10deg);
+}
+
+/* Clients Section */
+.logo-text {
+  text-align: center;
+  font-size: large;
+  margin: 20px 0;
+}
+
+.logo {
+  margin: 20px 10%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 40px 80px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo div img {
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 150px;
+  object-fit: cover;
+}
+
+/* Card Section */
+.three-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  margin: 20px 10%;
+  border: 2px solid black;
+  box-shadow: 0 0 10px black;
+}
+
+.card {
+  border: 2px solid black;
+  border-radius: 15px;
+  text-align: center;
+  margin: 20px;
+  box-shadow: 0 0 10px black;
+  width: 300px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+}
+
+/* Typography */
+h3, p {
+  margin: 20px 0;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .hero div {
+    width: 100%;
+  }
+
+  .logo {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .three-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <nav>
+    <div><p>My Logo</p></div>
+    <div>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+    <div>
+      <button>Sign Up</button>
+      <button>Login</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Hero Title</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+      <button>Sign Up</button>
+    </div>
+    <div>
+      <img src="https://images.pexels.com/photos/18681382/pexels-photo-18681382.jpeg" alt="Hero Image" />
+    </div>
+  </section>
+
+  <h2 class="logo-text">Our Clients</h2>
+  <section class="logo">
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+  </section>
+
+  <section class="three-card">
+    <div class="card">
+      <img src="https://images.pexels.com/photos/2287252/pexels-photo-2287252.jpeg" alt="">
+      <h3>Card Title</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+    </div>
+    <div class="card">
+      <img src="https://images.pexels.com/photos/1043473/pexels-photo-1043473.jpeg" alt="">
+      <h3>Card Title</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+    </div>
+    <div class="card">
+      <img src="https://images.pexels.com/photos/769772/pexels-photo-769772.jpeg" alt="">
+      <h3>Card Title</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+    </div>
+  </section>
+</body>
+</html>

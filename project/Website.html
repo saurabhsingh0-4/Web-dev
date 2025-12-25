@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dwoudy</title>
+    <style>
+       /* * Slector Use For all div */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            background-color: aqua;
+           display: flex; 
+           justify-content:space-around;
+           align-items: center;
+           color: black
+
+        }
+        nav div ul{
+            display: flex;
+            gap: 20px;
+            font-size: large;
+            list-style-type: none;
+            cursor: pointer;
+        }
+        nav div button{
+            border-radius: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+            border: none;
+        }
+         /* Button AnimaTion */
+        nav div button:hover{
+            background-color: rgb(21, 128, 243);
+            color: white;
+            
+        }
+        .hero{
+            display: flex;
+            padding: 40px 80px;
+            justify-content: space-around;
+            align-items: center;
+            background-color: aqua;
+        }
+       .hero div{
+        width: 50%;
+       }
+       .hero div h1{
+        font-size: 3rem;
+        margin-bottom: 1rem;
+       }
+       .hero div p{
+          font-size: 1.2rem;
+          margin-bottom: 2rem;
+       }
+       .hero div button{
+        border-radius: 20px;
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        font: bold;
+        width: 100px;
+       }
+       .hero div button:hover{
+        background-color:rgb(21, 128, 243);
+        color: white;
+       }
+       .hero div img{
+        width: 100%;
+        border-radius: 20px;
+        object-fit: cover;
+        box-shadow: 0 0 10px rgb(35, 222, 6);
+       }
+       .hero div img:hover{
+        transform: rotate(10deg);
+        transition: all 0.5s ease-in-out;
+       }
+       .logo-text{
+        text-align: center;
+        font-size: large;
+        margin: 20px 0;
+       }
+       .logo{
+        
+        margin: 20px 10%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 5px;
+        padding: 40px 80px;
+       }
+       .logo div img{
+        border: 1px solid black;
+        border-radius: 5px;
+        width: 200px;
+        margin: 5px 5px;
+        object-fit: cover;
+       }
+        .three-card{
+            display: flex;
+            margin: 20px 10%;
+            justify-content: space-evenly;
+            border: 2px solid black;
+            box-shadow: 0 0 10px black;
+        }
+        .card img{
+            width: 150px;
+            margin: 40px 80px;
+            border: 2px solid black;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 0 10px black;
+            
+            
+        }
+        .card {
+           border: 2px solid black;   
+           margin: 20px 40px; 
+           border-radius: 15px;
+           text-align: center;
+           box-shadow: 0 0 10px black;
+        }
+        h3{
+            margin: 20px 0;
+        }
+        p{
+            margin: 20px 0;
+        }
+        /* @media quariy */
+        /* @media screen and (max-width:976px) and (min-width:480px){
+            body{
+                background-color: orange;
+            }
+            .three-card{
+                /* flex-direction: column; */
+                /* flex-wrap: wrap;
+            }
+            .logo{
+                flex-direction: column;
+            }
+        } */
+        /* @media only screen and (max-width: 600px) {
+  
+            body {
+            background-color: lightblue;
+            }
+            .three-card{
+            display: wrap;
+            margin: 20px 10%;
+            justify-content: space-evenly;
+            border: 2px solid black;
+            box-shadow: 0 0 10px black;
+            }
+            .logo{
+                flex-direction: column;
+            }
+            .card {
+           border: 2px solid black;   
+           margin: 20px 40px; 
+           border-radius: 15px;
+           text-align: center;
+           box-shadow: 0 0 10px black;
+            }
+        }  */
+        /* media quariy */
+
+        /* small phone */
+       @media (max-width: px){
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            background-color: aqua;
+           display: flex; 
+           justify-content:space-around;
+           align-items: center;
+           color: black
+
+        }
+        nav div ul{
+            display: flex;
+            gap: 20px;
+            font-size: large;
+            list-style-type: none;
+            cursor: pointer;
+        }
+        nav div button{
+            border-radius: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+            border: none;
+        }
+         /* Button AnimaTion */
+        nav div button:hover{
+            background-color: rgb(21, 128, 243);
+            color: white;
+            
+        }
+        .hero{
+            display: flex;
+            padding: 40px 80px;
+            justify-content: space-around;
+            align-items: center;
+            background-color: aqua;
+        }
+       .hero div{
+        width: 50%;
+       }
+       .hero div h1{
+        font-size: 3rem;
+        margin-bottom: 1rem;
+       }
+       .hero div p{
+          font-size: 1.2rem;
+          margin-bottom: 2rem;
+       }
+       .hero div button{
+        border-radius: 20px;
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        font: bold;
+        width: 100px;
+       }
+       .hero div button:hover{
+        background-color:rgb(21, 128, 243);
+        color: white;
+       }
+       .hero div img{
+        width: 100%;
+        border-radius: 20px;
+        object-fit: cover;
+        box-shadow: 0 0 10px rgb(35, 222, 6);
+       }
+       .hero div img:hover{
+        transform: rotate(10deg);
+        transition: all 0.5s ease-in-out;
+       }
+       .logo-text{
+        text-align: center;
+        font-size: large;
+        margin: 20px 0;
+       }
+       .logo{
+        
+        margin: 20px 10%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 5px;
+        padding: 40px 80px;
+       }
+       .logo div img{
+        border: 1px solid black;
+        border-radius: 5px;
+        width: 200px;
+        margin: 5px 5px;
+        object-fit: cover;
+       }
+        .three-card{
+            display: flex;
+            margin: 20px 10%;
+            justify-content: space-evenly;
+            border: 2px solid black;
+            box-shadow: 0 0 10px black;
+        }
+        .card img{
+            width: 150px;
+            margin: 40px 80px;
+            border: 2px solid black;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 0 10px black;
+            
+            
+        }
+        .card {
+           border: 2px solid black;   
+           margin: 20px 40px; 
+           border-radius: 15px;
+           text-align: center;
+           box-shadow: 0 0 10px black;
+        }
+        h3{
+            margin: 20px 0;
+        }
+        p{
+            margin: 20px 0;
+        }
+            
+        }
+        /*  phone */
+        @media (min-width: 576px) and (max-width:767.98px){
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            background-color: aqua;
+           display: flex; 
+           justify-content:space-around;
+           align-items: center;
+           color: black
+
+        }
+        nav div ul{
+            display: flex;
+            gap: 20px;
+            font-size: large;
+            list-style-type: none;
+            cursor: pointer;
+        }
+        nav div button{
+            border-radius: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+            border: none;
+        }
+         /* Button AnimaTion */
+        nav div button:hover{
+            background-color: rgb(21, 128, 243);
+            color: white;
+            
+        }
+        .hero{
+            display: flex;
+            padding: 40px 80px;
+            justify-content: space-around;
+            align-items: center;
+            background-color: aqua;
+        }
+       .hero div{
+        width: 50%;
+       }
+       .hero div h1{
+        font-size: 3rem;
+        margin-bottom: 1rem;
+       }
+       .hero div p{
+          font-size: 1.2rem;
+          margin-bottom: 2rem;
+       }
+       .hero div button{
+        border-radius: 20px;
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        font: bold;
+        width: 100px;
+       }
+       .hero div button:hover{
+        background-color:rgb(21, 128, 243);
+        color: white;
+       }
+       .hero div img{
+        width: 100%;
+        border-radius: 20px;
+        object-fit: cover;
+        box-shadow: 0 0 10px rgb(35, 222, 6);
+       }
+       .hero div img:hover{
+        transform: rotate(10deg);
+        transition: all 0.5s ease-in-out;
+       }
+       .logo-text{
+        text-align: center;
+        font-size: large;
+        margin: 20px 0;
+       }
+       .logo{
+        
+        margin: 20px 10%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 5px;
+        padding: 40px 80px;
+       }
+       .logo div img{
+        border: 1px solid black;
+        border-radius: 5px;
+        width: 200px;
+        margin: 5px 5px;
+        object-fit: cover;
+       }
+        .three-card{
+            display: flex;
+            margin: 20px 10%;
+            justify-content: space-evenly;
+            border: 2px solid black;
+            box-shadow: 0 0 10px black;
+        }
+        .card img{
+            width: 150px;
+            margin: 40px 80px;
+            border: 2px solid black;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 0 10px black;
+            
+            
+        }
+        .card {
+           border: 2px solid black;   
+           margin: 20px 40px; 
+           border-radius: 15px;
+           text-align: center;
+           box-shadow: 0 0 10px black;
+        }
+        h3{
+            margin: 20px 0;
+        }
+        p{
+            margin: 20px 0;
+        }
+
+        }
+        /* tablet */
+        @media (min-width: 768px) and (max-width:991.98px){
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            background-color: aqua;
+           display: flex; 
+           justify-content:space-around;
+           align-items: center;
+           color: black
+
+        }
+        nav div ul{
+            display: flex;
+            gap: 20px;
+            font-size: large;
+            list-style-type: none;
+            cursor: pointer;
+        }
+        nav div button{
+            border-radius: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+            border: none;
+        }
+         /* Button AnimaTion */
+        nav div button:hover{
+            background-color: rgb(21, 128, 243);
+            color: white;
+            
+        }
+        .hero{
+            display: flex;
+            padding: 40px 80px;
+            justify-content: space-around;
+            align-items: center;
+            background-color: aqua;
+        }
+       .hero div{
+        width: 50%;
+       }
+       .hero div h1{
+        font-size: 3rem;
+        margin-bottom: 1rem;
+       }
+       .hero div p{
+          font-size: 1.2rem;
+          margin-bottom: 2rem;
+       }
+       .hero div button{
+        border-radius: 20px;
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        font: bold;
+        width: 100px;
+       }
+       .hero div button:hover{
+        background-color:rgb(21, 128, 243);
+        color: white;
+       }
+       .hero div img{
+        width: 100%;
+        border-radius: 20px;
+        object-fit: cover;
+        box-shadow: 0 0 10px rgb(35, 222, 6);
+       }
+       .hero div img:hover{
+        transform: rotate(10deg);
+        transition: all 0.5s ease-in-out;
+       }
+       .logo-text{
+        text-align: center;
+        font-size: large;
+        margin: 20px 0;
+       }
+       .logo{
+        
+        margin: 20px 10%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 5px;
+        padding: 40px 80px;
+       }
+       .logo div img{
+        border: 1px solid black;
+        border-radius: 5px;
+        width: 200px;
+        margin: 5px 5px;
+        object-fit: cover;
+       }
+        .three-card{
+            display: flex;
+            margin: 20px 10%;
+            justify-content: space-evenly;
+            border: 2px solid black;
+            box-shadow: 0 0 10px black;
+        }
+        .card img{
+            width: 150px;
+            margin: 40px 80px;
+            border: 2px solid black;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 0 10px black;
+            
+            
+        }
+        .card {
+           border: 2px solid black;   
+           margin: 20px 40px; 
+           border-radius: 15px;
+           text-align: center;
+           box-shadow: 0 0 10px black;
+        }
+        h3{
+            margin: 20px 0;
+        }
+        p{
+            margin: 20px 0;
+        }
+
+        }
+        /* desktop */
+        @media (min-width: 992px) and (max-width:1199.98px){
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            background-color: aqua;
+           display: flex; 
+           justify-content:space-around;
+           align-items: center;
+           color: black
+
+        }
+        nav div ul{
+            display: flex;
+            gap: 20px;
+            font-size: large;
+            list-style-type: none;
+            cursor: pointer;
+        }
+        nav div button{
+            border-radius: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+            border: none;
+        }
+         /* Button AnimaTion */
+        nav div button:hover{
+            background-color: rgb(21, 128, 243);
+            color: white;
+            
+        }
+        .hero{
+            display: flex;
+            padding: 40px 80px;
+            justify-content: space-around;
+            align-items: center;
+            background-color: aqua;
+        }
+       .hero div{
+        width: 50%;
+       }
+       .hero div h1{
+        font-size: 3rem;
+        margin-bottom: 1rem;
+       }
+       .hero div p{
+          font-size: 1.2rem;
+          margin-bottom: 2rem;
+       }
+       .hero div button{
+        border-radius: 20px;
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        font: bold;
+        width: 100px;
+       }
+       .hero div button:hover{
+        background-color:rgb(21, 128, 243);
+        color: white;
+       }
+       .hero div img{
+        width: 100%;
+        border-radius: 20px;
+        object-fit: cover;
+        box-shadow: 0 0 10px rgb(35, 222, 6);
+       }
+       .hero div img:hover{
+        transform: rotate(10deg);
+        transition: all 0.5s ease-in-out;
+       }
+       .logo-text{
+        text-align: center;
+        font-size: large;
+        margin: 20px 0;
+       }
+       .logo{
+        
+        margin: 20px 10%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 5px;
+        padding: 40px 80px;
+       }
+       .logo div img{
+        border: 1px solid black;
+        border-radius: 5px;
+        width: 200px;
+        margin: 5px 5px;
+        object-fit: cover;
+       }
+        .three-card{
+            display: flex;
+            margin: 20px 10%;
+            justify-content: space-evenly;
+            border: 2px solid black;
+            box-shadow: 0 0 10px black;
+        }
+        .card img{
+            width: 150px;
+            margin: 40px 80px;
+            border: 2px solid black;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 0 10px black;
+            
+            
+        }
+        .card {
+           border: 2px solid black;   
+           margin: 20px 40px; 
+           border-radius: 15px;
+           text-align: center;
+           box-shadow: 0 0 10px black;
+        }
+        h3{
+            margin: 20px 0;
+        }
+        p{
+            margin: 20px 0;
+        }
+
+        }
+        /* tv */
+        @media (min-width: 1400px) {
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            background-color: aqua;
+           display: flex; 
+           justify-content:space-around;
+           align-items: center;
+           color: black
+
+        }
+        nav div ul{
+            display: flex;
+            gap: 20px;
+            font-size: large;
+            list-style-type: none;
+            cursor: pointer;
+        }
+        nav div button{
+            border-radius: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+            border: none;
+        }
+         /* Button AnimaTion */
+        nav div button:hover{
+            background-color: rgb(21, 128, 243);
+            color: white;
+            
+        }
+        .hero{
+            display: flex;
+            padding: 40px 80px;
+            justify-content: space-around;
+            align-items: center;
+            background-color: aqua;
+        }
+       .hero div{
+        width: 50%;
+       }
+       .hero div h1{
+        font-size: 3rem;
+        margin-bottom: 1rem;
+       }
+       .hero div p{
+          font-size: 1.2rem;
+          margin-bottom: 2rem;
+       }
+       .hero div button{
+        border-radius: 20px;
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
+        font: bold;
+        width: 100px;
+       }
+       .hero div button:hover{
+        background-color:rgb(21, 128, 243);
+        color: white;
+       }
+       .hero div img{
+        width: 100%;
+        border-radius: 20px;
+        object-fit: cover;
+        box-shadow: 0 0 10px rgb(35, 222, 6);
+       }
+       .hero div img:hover{
+        transform: rotate(10deg);
+        transition: all 0.5s ease-in-out;
+       }
+       .logo-text{
+        text-align: center;
+        font-size: large;
+        margin: 20px 0;
+       }
+       .logo{
+        
+        margin: 20px 10%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border: 1px solid black;
+        border-radius: 5px;
+        padding: 40px 80px;
+       }
+       .logo div img{
+        border: 1px solid black;
+        border-radius: 5px;
+        width: 200px;
+        margin: 5px 5px;
+        object-fit: cover;
+       }
+        .three-card{
+            display: flex;
+            margin: 20px 10%;
+            justify-content: space-evenly;
+            border: 2px solid black;
+            box-shadow: 0 0 10px black;
+        }
+        .card img{
+            width: 150px;
+            margin: 40px 80px;
+            border: 2px solid black;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0 0 10px black;
+            
+            
+        }
+        .card {
+           border: 2px solid black;   
+           margin: 20px 40px; 
+           border-radius: 15px;
+           text-align: center;
+           box-shadow: 0 0 10px black;
+        }
+        h3{
+            margin: 20px 0;
+        }
+        p{
+            margin: 20px 0;
+        }
+
+        }
+       
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div>
+            <p>
+                My Logo
+            </p>
+        </div>
+
+        <div>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+        <div>
+         <button>Sing Up</button> 
+         <button>Login</button>   
+        </div>
+    </nav>
+    <section class="hero">
+    <div>
+        <h1>Hero Title</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati maxime repellendus quod temporibus, nostrum tempore enim. Facilis delectus vero harum quaerat fuga natus assumenda. Nisi ipsa recusandae repudiandae ad blanditiis earum aperiam itaque dignissimos libero asperiores aliquid, ut facere veritatis amet, vitae voluptate, beatae saepe nihil dolorum repellendus enim autem!</p>
+        <button>Sing up</button>
+
+    </div>
+    <div>
+         
+        <img 
+        width="400px"
+        src="https://images.pexels.com/photos/18681382/pexels-photo-18681382.jpeg" alt="">
+    </div>
+        
+
+    </section>
+
+    <h2 class="logo-text"> Our Clients</h2>
+    <section class="logo">
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+    <div><img src="https://images.pexels.com/photos/1337380/pexels-photo-1337380.jpeg" alt=""></div>
+      
+      
+    </section>
+    <section class="three-card">
+        <div class="card">
+             <img src="https://images.pexels.com/photos/2287252/pexels-photo-2287252.jpeg" alt="">
+            <h3>Card Title</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit ducimus ipsum obcaecati, reprehenderit rem corporis. Ab repellendus ipsum repellat repudiandae!</p>
+
+        </div>
+        <div class="card">
+            <img src="https://images.pexels.com/photos/1043473/pexels-photo-1043473.jpeg" alt="">
+            <h3>Card Title</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit ducimus ipsum obcaecati, reprehenderit rem corporis. Ab repellendus ipsum repellat repudiandae!</p>
+
+        </div>
+        <div class="card">
+            <img src="https://images.pexels.com/photos/769772/pexels-photo-769772.jpeg" alt="">
+            <h3>Card Title</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit ducimus ipsum obcaecati, reprehenderit rem corporis. Ab repellendus ipsum repellat repudiandae!</p>
+
+        </div>
+
+    </section>
+</body>
+</html>

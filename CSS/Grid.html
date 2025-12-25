@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css</title>
+    <style>
+     div{
+
+     }
+     .parrent{
+        border: 2px solid black;
+       display: grid;
+       /* background-color: blueviolet; */
+       grid-template-rows: repeat(8,60px);
+       grid-template-columns: repeat(5,60px);
+       grid-gap: 10px;
+
+     }
+     .child1{
+       border: 1px dashed;
+       background-color: aqua;
+     }
+     .child2{
+        border: 1px dashed;
+        background-color: aqua;
+     }
+     .child3{
+        border: 1px dashed;
+        background-color: aqua;
+     }
+     .child4{
+        border: 1px dashed;
+        background-color: aqua;
+     }
+     .child5{
+        border: 1px dashed;
+        background-color: aqua;
+        
+     }
+     .itam{
+        background-color: grey;
+        grid-row-start: 1;
+        grid-row-end: 3;
+        grid-column-start: 2;
+        grid-column-end: 2;
+     }
+     .itam1{
+        background-color: yellow;
+        
+        grid-row-start: 2;
+        grid-column-end: 3;
+        grid-column-start: 2;
+        grid-column-end: 5;
+     }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="parrent">
+        <div class="child1 itam">Iteam 1</div>
+        <div class="child2">Iteam 2</div>
+        <div class="child3">Iteam 3</div>
+        <div class="child4 itam1">Iteam 4</div>
+        <div class="child5">Iteam 5</div>
+        <div class="child5">Iteam 6</div>
+        <div class="child5">Iteam 7</div>
+        <div class="child5">Iteam 8</div>
+    </div>
+</body>
+</html>

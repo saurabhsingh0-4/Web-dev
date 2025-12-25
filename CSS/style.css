@@ -1,0 +1,33 @@
+div{
+    border: 1px solid black;
+}
+
+.parent{
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+    /* gap: 2px; */
+    
+}
+.child{
+    height: 80px;
+    width: 50px;
+    display: flex;
+    justify-content: cente r;
+    align-items: center;
+    
+}
+#child2{
+    display: flex;
+    order: 2;
+}
+#child4{
+    display: flex;
+    order: 4;
+}
+#child3{
+    display: flex;
+    order: 5;
+}

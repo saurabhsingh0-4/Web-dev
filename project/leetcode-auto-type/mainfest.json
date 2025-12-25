@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode Auto Write",
+  "version": "1.0",
+  "description": "Paste copied code automatically into LeetCode editor.",
+  "permissions": ["scripting"],
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_title": "Auto Write Code"
+  }
+}

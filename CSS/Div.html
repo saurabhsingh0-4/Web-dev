@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Css</title>
+  <style>
+  div{
+
+
+  }
+  .parrent{
+    
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns:repeat(5,60px) ;
+    grid-template-rows: repeat(4,60px);
+    grid-gap: 4px;
+  }
+  .child{
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .itam{
+    background-color: #fa0606;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        grid-column-start: 1;
+        grid-column-end: 4;
+  }
+  .itam1{
+    background-color: yellow;
+    grid-row-start:2 ;
+    grid-row-end: 4;
+    grid-column-start: 1;
+    grid-column-end: 3;
+  }
+  .itam2{
+    background-color: #fa0606;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 4;
+    grid-column-end: 6;
+  }
+  .itam3{
+    background-color: rgb(243, 8, 180);
+    grid-row-start:2;
+    grid-row-end: 3;
+    grid-column-start: 3;
+    grid-column-end: 6;
+
+  }
+  .itam4{
+    background-color: rgb(243, 8, 180);
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 3;
+    grid-column-end: 6;
+  }
+  .itam5{
+    background-color: #0694fa;
+    grid-row-start: 4;
+    grid-row-end: 5;
+    grid-column-start: 1;
+    grid-column-end: 2;
+  }
+  .itam6{
+    background-color: #0694fa;
+    grid-row-start: 4;
+    grid-row-end: 5;
+    grid-column-start: 2;
+    grid-column-end: 5;
+  }
+  .itam7{
+    background-color: #0694fa;
+    /* grid-row-start: 4;
+    grid-row-end: 5;
+    grid-column-start: 5;
+    grid-column-end: 6; */
+    /* grid-row: start/end;
+    grid-column:  start/end;
+    grid grid-area: row start/column start/row end/column/end; */
+    grid grid-area: 4/5/5/6;
+  }
+  </style>
+</head>
+<body>
+  <div class="parrent">
+    <div class="child itam"></div>
+    <div class="child itam"></div>
+    <div class="child itam2"></div>
+    <div class="child itam1"></div>
+    <div class="child itam1"></div>
+    <div class="child itam2"></div>
+    <div class="child itam1"></div>
+    <div class="child itam1"></div>
+    <div class="child itam3 "></div>
+    <div class="child itam3"></div>
+    <div class="child itam3"></div>
+    <div class="child itam4"></div>
+    <div class="child itam4"></div>
+    <div class="child itam4"></div>
+   <div class="child itam5"></div>
+   <div class="child itam6"></div>
+   <div class="child itam7"></div>
+
+  </div>
+</body>
+</html>

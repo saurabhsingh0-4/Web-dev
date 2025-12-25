@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.navbar{
+ height: 60px;
+ background-color: #0f1111;
+ color: white;
+ display: flex;
+ /* gap: 5%; */
+ justify-content: space-evenly;
+}
+.nav-logo {
+    height: 50px;
+    width: 100px;
+    margin-left: 50px; 
+}
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+}
+.logo {
+    background-image: url(https://freelogopng.com/images/all_img/1688364329amazon-logo-png-white.png);
+    height: 50px;
+    width: 100px;
+    background-size: contain; 
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 10px;
+    cursor: pointer;
+}
+.nav-add{
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+.nav-add:hover{
+    border: 2px solid white;
+}
+.add-first{
+    color:#cccccc;
+    font-size: 1rem;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 5px;
+    border: 2px solid transparent;
+}
+.nav-search:hover{
+    border: 3px solid orange;
+    border-radius: 4.5px;
+}
+.search-icon{
+    
+    background-color:rgb(249, 162, 12);
+    width: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px;
+    cursor: pointer;
+
+}
+.search-select{
+    background-color: #f3f3f3;
+    width: 80px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+.search-input{
+    width: 600px;
+    font-size: 1rem;
+    border: none;
+    
+}
+.country{
+    display: flex;
+    margin: 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+.country:hover{
+   border: 2px solid white;
+   
+}
+.country-logo{
+   width: 20px;
+   display: flex;
+   align-items: center;
+   /* gap: 2%; */
+
+}
+.sing{
+    margin: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+.sing:hover{
+   border: 2px solid white;
+}
+.retrn{
+    margin: 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+.retrn:hover{
+    border: 2px solid white;
+}
+.cart{
+    margin: 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: large;
+}
+.cart:hover{
+    border: 2px solid white;
+}
+
+/* panel */
+.panel {
+    background-color: #222f3d;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    flex-wrap: wrap; /* Allows wrapping when screen is smaller */
+}
+/* All section with icon and text */
+.all {
+    display: flex;
+    color: white;
+    align-items: center;
+    gap: 10px;
+    margin-right: 20px;
+    border: 2px solid transparent;
+}
+.all:hover{
+     border: 2px solid white;
+}
+
+/* Navigation links container */
+.panel-op {
+    display: flex;
+    flex-wrap: wrap; /* Wraps items to next line if needed */
+    gap: 15px;
+    flex-grow: 1; /* Makes it take remaining space */
+    justify-content: flex-start; /* Align items to the start */
+}
+
+/* Style for each link */
+.panel-op p {
+    color: white;
+    margin: 0;
+    padding: 5px 10px;
+    cursor: pointer;
+    white-space: nowrap; /* Prevent text from breaking into multiple lines */
+    border: 2px solid transparent;
+}
+
+
+.panel-op p:hover {
+     border: 2px solid white;
+}
+/* Hero Section */
+.hero{
+    background-image: url(https://images-eu.ssl-images-amazon.com/images/G/31/IN/Prime/GIF/1/Jupiter25_H1_Prime_PC_2_2x._CB801695360_.jpg);
+    background-size: cover;
+    height: 400px;
+}
+
+.shop-section {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    border: 2px dashed red; /* for visibility */
+    height: 500px; /* test height */
+}
+
+
+.box{
+    margin-top: 10px;
+    border: 2px solid black;
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0 15px;
+}
+.box-img{
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.content{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.content p{
+    color: #007185;
+}
